@@ -1,19 +1,20 @@
-<h1 align="center">Hi 👋, I'm Vitor Coimbra</h1>
-<h3 align="center">A back-end developer from Brazil</h3>
+### Hi, I'm Vitor Coimbra — Full-Stack Software Engineer
 
-- 🌱 I’m currently learning **Java using the Spring Boot framework**
+I build end-to-end web applications, REST APIs, and search/integration backends focused on reliability, security, and measurable impact.
 
-- 👨‍💻 All of my projects are available at [https://github.com/CoimbraVitor](https://github.com/CoimbraVitor)
+**Selected Production Impact**
+- **Java 8 → 17 Migration (NVOIP):** Led the codebase upgrade, reducing deployment time by **83%** (1 min → 10 s).
+- **Centralized Authentication (NVOIP):** Architected an OAuth 2.0 / JWT Authorization Server (`Spring Security` + `Spring Authorization Server`) with refresh token policies across services.
+- **Workflow Integrations & Payments (NVOIP):** Built REST API + webhook integrations with Zapier and Make (**-30%** client operational rework) and evolved the billing engine for multi-channel payments (PIX, boleto, Cielo).
+- **End-to-End Corporate Systems (LEVTY):** Developing web interfaces (`React`, `JavaScript`), REST APIs, and `Elasticsearch` indexing/search from technical discovery with clients and leadership to production delivery.
 
-- 📫 How to reach me **vitinhocoimbra81@gmail.com**
+**Featured Projects**
+- [grpc-x-rest](https://github.com/CoimbraVitor/grpc-x-rest) — Empirical latency benchmark comparing gRPC (HTTP/2 + Protobuf) vs. REST (HTTP/1.1 + JSON) in Go with monotonic high-resolution clocks and statistical analysis in Python.
+- [formula1_chatbot](https://github.com/CoimbraVitor/formula1_chatbot) — Conversational Formula 1 web app combining `FastF1` → Parquet data pipelines, hybrid structured/LLM routing, and a local Hugging Face model (`Qwen2.5-1.5B`).
+- [hamburgueria](https://github.com/CoimbraVitor/hamburgueria) — Reference implementation of all 23 GoF Design Patterns in Java with JUnit tests, PlantUML diagrams, and documented architectural trade-offs.
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/coimbra-vitor/](https://www.linkedin.com/in/coimbra-vitor/)
+**Core Stack:** `Java` · `Spring Boot` · `Spring Security` · `OAuth 2.0 / JWT` · `REST APIs` · `JavaScript` · `React` · `Elasticsearch` · `PostgreSQL` · `MySQL`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/coimbra-vitor" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="coimbra-vitor" height="30" width="40" /></a>
-<a href="https://instagram.com/vitor_coimbra_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vitor_coimbra_" height="30" width="40" /></a>
-</p>
+**Find me:** [LinkedIn](https://www.linkedin.com/in/coimbra-vitor/) · [Email](mailto:vitinhocoimbra81@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<sub>Currently building: containerized Full-Stack AI systems (Hybrid RAG, Tool Calling, MCP, Evals) with Docker.</sub>
