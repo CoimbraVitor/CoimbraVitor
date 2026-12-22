@@ -9,11 +9,12 @@ I build end-to-end web applications, REST APIs, and search/integration backends 
 - **End-to-End Corporate Systems (LEVTY):** Developing web interfaces (`React`, `JavaScript`), REST APIs, and `Elasticsearch` indexing/search from technical discovery with clients and leadership to production delivery.
 
 **Featured Projects**
+- [ViTrip](https://github.com/CoimbraVitor/ViTrip) ([Live Demo](https://vi-trip.vercel.app/demo)) — Mobile-first Full-Stack AI travel companion PWA built with Next.js 15, React 19, TypeScript, Hexagonal Architecture (`arch:check`), Supabase (`PostgreSQL` + RLS + `pgvector` RAG), Gemini AI (BYOK AES-256-GCM, Zod guardrails), offline Travel Wallet, and 75 unit tests.
 - [grpc-x-rest](https://github.com/CoimbraVitor/grpc-x-rest) — Empirical latency benchmark comparing gRPC (HTTP/2 + Protobuf) vs. REST (HTTP/1.1 + JSON) in Go with monotonic high-resolution clocks and statistical analysis in Python.
 - [formula1_chatbot](https://github.com/CoimbraVitor/formula1_chatbot) — Conversational Formula 1 web app combining `FastF1` → Parquet data pipelines, hybrid structured/LLM routing, and a local Hugging Face model (`Qwen2.5-1.5B`).
 - [hamburgueria](https://github.com/CoimbraVitor/hamburgueria) — Reference implementation of all 23 GoF Design Patterns in Java with JUnit tests, PlantUML diagrams, and documented architectural trade-offs.
 
-**Core Stack:** `Java` · `Spring Boot` · `Spring Security` · `OAuth 2.0 / JWT` · `REST APIs` · `JavaScript` · `React` · `Elasticsearch` · `PostgreSQL` · `MySQL`
+**Core Stack:** `Java` · `Spring Boot` · `Spring Security` · `OAuth 2.0 / JWT` · `REST APIs` · `JavaScript` · `TypeScript` · `React` · `Elasticsearch` · `PostgreSQL` · `MySQL`
 
 **Find me:** [LinkedIn](https://www.linkedin.com/in/coimbra-vitor/) · [Email](mailto:vitinhocoimbra81@gmail.com)
 
